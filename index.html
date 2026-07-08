@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ÇayTakip</title>
+
+<link rel="manifest" href="manifest.json">
+
+<style>
+
+body{
+background:#1d1d1d;
+color:white;
+font-family:Arial;
+margin:0;
+padding:15px;
+}
+
+h1{
+text-align:center;
+}
+
+.top{
+background:#2b2b2b;
+padding:15px;
+border-radius:12px;
+margin-bottom:15px;
+}
+
+.card{
+background:#303030;
+padding:12px;
+margin-bottom:10px;
+border-radius:10px;
+}
+
+input{
+width:100%;
+padding:10px;
+font-size:18px;
+border-radius:8px;
+border:none;
+margin-bottom:10px;
+}
+
+.row{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+button{
+width:55px;
+height:55px;
+font-size:30px;
+border:none;
+border-radius:12px;
+}
+
+.plus{
+background:#1fa34a;
+color:white;
+}
+
+.minus{
+background:#c0392b;
+color:white;
+}
+
+.count{
+font-size:28px;
+width:50px;
+text-align:center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>☕ ÇayTakip</h1>
+
+<div class="top">
+
+<h2>Toplam Çay :
+<span id="toplam">0</span>
+</h2>
+
+<h2>Ciro :
+<span id="ciro">0</span> TL
+</h2>
+
+</div>
+
+<div id="liste"></div>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
